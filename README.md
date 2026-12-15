@@ -30,21 +30,40 @@ Senior citizens had a higher churn rate (41.68%) than non-senior citizens (23.61
 
 
 ###Key Findings
+
 Overall customer churn rate was 26.54%.
+
 Customers with 0–12 months of tenure had the highest churn rate (47.44%).
+
 Electronic check users had a 45.29% churn rate.
+
 Fiber optic customers had a 41.89% churn rate.
+
 Senior citizens had a 41.68% churn rate.
+
 Customers who left paid an average monthly charge of $74.44, compared with $61.27 for customers who stayed.
 
+
+
 ###Project Conclusion
+
 I analyzed 7,043 customer records using Python, Pandas, and Matplotlib to understand customer churn patterns.
-The analysis revealed that newer customers and certain customer groups had higher churn rates. These findings can help a company investigate customer retention opportunities, pricing concerns, and customer service improvements.
+
+The analysis revealed that newer customers and certain customer groups had higher churn rates. 
+
+These findings can help a company investigate customer retention opportunities, pricing concerns, and customer service improvements.
+
 
 ###Skills Demonstrated
+
 Python
+
 Pandas
+
 Matplotlib
+
 Data Cleaning
+
 Exploratory Data Analysis (EDA)
+
 Data Visualization
